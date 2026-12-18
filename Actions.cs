@@ -33,6 +33,12 @@ public static class Actions
         if (loot != null)
             message += " " + PickUp(player, loot);
 
+        if (game.Map.IsTrap(newX, newY))
+        {
+            player.TakeDamage(3);
+            message += " Ловушка! -3 HP.";
+        }
+
         if (isExit)
         {
             game.Win();
