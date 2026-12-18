@@ -5,11 +5,12 @@ public class Item
     // Виды предметов
     public const string Potion = "зелье";
     public const string Weapon = "оружие";
+    public const string Armor = "броня";
     public const string Key = "ключ";
 
     public string Name { get; }
     public string Kind { get; }     // один из видов выше
-    public int Power { get; }       // зелье: сколько здоровья лечит; оружие: сколько добавляет к атаке
+    public int Power { get; }       // зелье: лечение; оружие: бонус атаки; броня: сила защиты
     public int Price { get; }       // цена у торговца
 
     public Item(string name, string kind, int power, int price)

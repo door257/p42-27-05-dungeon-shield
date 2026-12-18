@@ -50,6 +50,7 @@ public static class Levels
         {
             Catalog.SmallPotion(),
             Catalog.Sword(),
+            Catalog.Shield(),
         };
     }
 }

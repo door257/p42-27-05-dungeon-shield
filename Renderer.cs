@@ -54,6 +54,7 @@ public static class Renderer
         Player player = game.Player;
         return "HP " + player.Health + "/" + Player.MaxHealth +
                " | Атака " + player.Attack +
+               " | Броня " + player.Armor +
                " | Золото " + player.Gold +
                " | Ход " + game.Turn;
     }
