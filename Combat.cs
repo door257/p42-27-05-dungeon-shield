@@ -29,10 +29,10 @@ public static class Combat
         return "Вы ударили: " + monster.Name + " (-" + damage + "), у него осталось " + monster.Health + " HP.";
     }
 
-    // Монстр бьёт игрока. Брони у игрока нет. Возвращает сообщение для игрока.
+    // Монстр бьёт игрока. Броня игрока уменьшает урон, но минимум остаётся 1 HP.
     public static string MonsterAttacks(Monster monster, Player player)
     {
-        int damage = Damage(monster.Attack, 0);
+        int damage = Damage(monster.Attack, player.Armor);
         player.TakeDamage(damage);
         return monster.Name + " бьёт вас (-" + damage + ").";
     }
